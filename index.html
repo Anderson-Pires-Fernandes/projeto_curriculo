@@ -1,178 +1,160 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Meu Curriculo</title>
-  </head>
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title> Meu Curriculo </title>
+</head>
 
-  <style>
-    body {
-      background-color: #e1ebeb;
-    }
+<style>
+     body {
+        background-color: #e1ebeb;
+      }
 
-    .container-pagina {
-      background-color: #ffff;
-      padding: 10px;
-      border-radius: 8px;
-      width: 70%;
-      margin: 0 auto;
-    }
+      .container-pagina{
+        background-color: #ffff; padding: 10px; border-radius: 8px; width: 70%; margin: 0 auto;}
 
-    .nome-pessoa {
-      color: #0c8f8f;
-      margin-bottom: 15px;
-      font-size: 34px;
-      text-align: center;
-      /* margin-left: 50px;  Aplica margem na esquerda do elemento */
-    }
+        .nome-pessoa{color: #0c8f8f; margin-bottom: 15px;font-size: 34px;
+       text-align: center;
+        /* margin-left: 50px;  Aplica margem na esquerda do elemento */}
 
-    .nome_profissao {
-      color: #464444;
-      font-size: 24px;
-      text-align: center;
-      margin: 0;
-      margin-bottom: 10px;
-    }
+        .nome_profissao {
+        color: #464444;
+        font-size: 24px; 
+        text-align: center;
+        margin: 0;
+        margin-bottom: 10px;
+      }
 
-    .container-informacao-contato {
-      display: flex;
-      /* justify-content: space-between; */
-    }
-    .informacao_contato {
-      color: #3498db;
-      font-size: 16px;
-      margin: 10px;
-      width: 30%;
-    }
+      .container-informacao-contato{
+         display: flex; 
+         /* justify-content: space-between; */
+         
 
-    .link_contato {
-      text-decoration: nome;
-      color: #60afe3;
-    }
+      }
+      .informacao_contato {
+        color: #3498db;
+        font-size: 16px;
+        margin: 10px;
+        width: 30%;
 
-    .secao_curriculo {
-      font-size: 28px;
-      color: #3498db;
-      font-weight: bold;
-      border-left: 5px #3498db solid;
-      padding: 5px;
-    }
+      }
 
-    .descricao_resumo_profissional {
-      font-size: 18px;
-      text-align: justify;
-      color: #464444;
-    }
+      .link_contato {
+        text-decoration: nome;
+        color: #60afe3;
+      }
 
-    .cargo_experiencia {
-      font-size: 16px;
-      color: #464444;
-    }
+      .secao_curriculo {
+        font-size: 28px;
+        color: #3498db;
+        font-weight: bold;
+        border-left: 5px #3498db solid;
+        padding: 5px;
+      }
 
-    .empresa_experiencia {
-      font-size: 16px;
-      color: #3498db;
-    }
+      .descricao_resumo_profissional {
+        font-size: 18px;
+        text-align: justify;
+        color: #464444;
+      }
 
-    .periodo_experiencia {
-      font-size: 15px;
-      color: #a49e9e;
-    }
+      .cargo_experiencia {
+        font-size: 16px;
+        color: #464444;
+      }
 
-    .lista_experiencia {
-      font-size: 14px;
-      color: red;
-    }
+      .empresa_experiencia {
+        font-size: 16px;
+        color: #3498db;
+      }
 
-    /*
+      .periodo_experiencia {
+        font-size: 15px;
+        color: #a49e9e;
+      }
+
+      .lista_experiencia {
+        font-size: 14px;
+        color: #464444;
+      }
+
+      /*
       .secao_experiencia {
         color: purple !important;
         border-top: 5px #3498db solid !important;
       }
       */
 
-    .separador {
-      border: 0.5px solid;
-    }
-  </style>
+      .separador{border: 0.5px solid #3498db ;}
 
-  <body>
-    <div class="container-pagina">
-      <h1 class="nome-pessoa">João Silva</h1>
-      <p class="nome_profissao">Desenvolvedor Full Stack</p>
+      /* Esse estilo vai ser aplicado para baixo de */
+      @media(max-width:800px){
+        .container-informacao-contato {
+          flex-direction: column;
+          align-items: center;
+        }
+      }
 
-      <div class="container-informacao-contato">
-        <p class="informacao_contato">
-          Email:
-          <a
-            class="link_contato"
-            href="mailto:joao.silva@email.com"
-            target="_blank"
-          >
-            joao.silva@email.com</a
-          >
-        </p>
-        <p class="informacao_contato">
-          Telefone:
-          <a class="link_contato" href="tel:55119999-9999"> (11)9999-9999</a>
-        </p>
-      </div>
+      /* Esse estilo vai ser aplicado para cima de */
+      @media(min-width: 600px) {
 
-      <div class="container-informacao-contato">
-        <p class="informacao_contato">
-          Linkedln:
-          <a
-            class="link_contato"
-            href="Linkedln.com/in/joaosilva"
-            target="_blank"
-            >Linkedln.com/in/joaosilva</a
-          >
-        </p>
-        <p class="informacao_contato">
-          GitHub:
-          <a class="link_contato" href="github.com/joaosilva" target="_blank"
-            >github.com/joaosilva</a
-          >
-        </p>
-      </div>
-      <p class="informacao_contato">São Paulo, SP - Brasil</p>
+        body {background-color: #000;}
 
-      <div class="separador"></div>
+        .separador {border-color: red;}
+      }
 
-      <h2 class="secao_curriculo">Resumo Profissional</h2>
-      <p class="descricao_resumo_profissional">
-        Desenvolvedor Full Stack com 5 anos de experiência em desenvolvimento
-        web. Especializado em JavaScript, React, Node.js e banco de dados
-        relacionais. Experiência em arquitetura de sistemas escaláveis e
-        metodologias ágeis.
-      </p>
+</style>
 
-      <div class="separador"></div>
+<body>
 
-      <h2 class="secao_curriculo">Experiência Profissional</h2>
-      <h3 class="cargo_experiencia">Desenvolvedor Full Stack Sênior</h3>
-      <p class="empresa_experiencia">Tech Solutions Ltda - São paulo, SP</p>
-      <p class="periodo_experiencia">Março 2021 - Presente</p>
+   <div class="container-pagina">
+   
+   <h1 class="nome-pessoa">João Silva</h1>
+   <p class="nome_profissao">Desenvolvedor Full Stack</p>
 
-      <ul class="lista_experiencia">
-        <li>Desenvolvimento de aplicações web usando React e Node.js</li>
-        <li>Implemetação de APIs RESTful GraphQL</li>
-        <li>Gerenciamento de banco de dados PostgreSQL e MongoDB</li>
-        <li>Liderança técnica de equipe de 4 desenvolvedores</li>
-        <li>Redução de 40% no tempo de carregamento das aplicações</li>
-      </ul>
+   <div class="container-informacao-contato">
+   <p class="informacao_contato"> Email: <a class="link_contato"href="mailto:joao.silva@email.com" target="_blank"> joao.silva@email.com</a> </p> 
+   <p class="informacao_contato"> Telefone: <a class="link_contato" href="tel:55119999-9999"> (11)9999-9999</a> </p>
+   </div>
 
-      <h3 class="cargo_experiencia">Desenvolvedor Full Stack Pleno</h3>
-      <p class="empresa_experiencia">WebDev Agency - São Paulo, SP</p>
-      <p class="periodo_experiencia">Janeiro 2019 - Fevereiro 2021</p>
+   <div class="container-informacao-contato">
+   <p class="informacao_contato"> Linkedln: <a class="link_contato" href="Linkedln.com/in/joaosilva" target="_blank">Linkedln.com/in/joaosilva</a> </p>
+   <p class="informacao_contato"> GitHub: <a class="link_contato" href="github.com/joaosilva" target="_blank">github.com/joaosilva</a> </p>
+   </div>
+   <p class="informacao_contato">São Paulo, SP - Brasil</p>
 
-      <ul class="lista_experiencia">
-        <li>Desenvolvimento de sites e sistemas web personalizados</li>
-        <li>Integração com APIs de terceiros (pagamento, mapas e etc)</li>
-        <li>Manutenção e otimização de código legado</li>
-        <li>Participação em revisões de código e pair programming</li>
-      </ul>
-    </div>
-  </body>
+<div class="separador"></div>
+
+<h2 class="secao_curriculo">Resumo Profissional</h2>
+<p class="descricao_resumo_profissional">Desenvolvedor Full Stack com 5 anos de experiência em desenvolvimento web. Especializado em JavaScript, React, Node.js e banco de dados relacionais. Experiência em arquitetura de sistemas escaláveis e metodologias ágeis.</p>
+
+<div class="separador"></div>
+
+<h2 class="secao_curriculo">Experiência Profissional</h2>
+<h3 class="cargo_experiencia">Desenvolvedor Full Stack Sênior</h3>
+<p class="empresa_experiencia">Tech Solutions Ltda - São paulo, SP </p>
+<p class="periodo_experiencia">Março 2021 - Presente</p>
+
+<ul class="lista_experiencia">
+   <li>Desenvolvimento de aplicações web usando React e Node.js</li>
+   <li>Implemetação de APIs RESTful GraphQL</li>
+   <li>Gerenciamento de banco de dados PostgreSQL e MongoDB</li>
+   <li>Liderança técnica de equipe de 4 desenvolvedores</li>
+   <li>Redução de 40% no tempo de carregamento das aplicações</li>
+</ul>
+
+<h3 class="cargo_experiencia">Desenvolvedor Full Stack Pleno</h3>
+<P class="empresa_experiencia">WebDev Agency - São Paulo, SP</P>
+<p class="periodo_experiencia">Janeiro 2019 - Fevereiro 2021</p>
+
+<ul class="lista_experiencia">
+   <li>Desenvolvimento de sites e sistemas web personalizados</li>
+   <li>Integração com APIs de terceiros (pagamento, mapas e etc)</li>
+   <li>Manutenção e otimização de código legado</li>
+   <li>Participação em revisões de código e pair programming</li>
+</ul>
+
+</div>
+</body>
 </html>
